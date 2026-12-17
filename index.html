@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supra Visual Print | Gráfica e Comunicação Visual na Zona Norte de SP</title>
+<link rel="icon" type="image/png" href="mark.png">
+<link rel="canonical" href="https://supra-visual-print.pages.dev/">
+<meta property="og:url" content="https://supra-visual-print.pages.dev/">
+<meta name="theme-color" content="#2c2a5e">
+<meta name="description" content="Gráfica e comunicação visual no Carandiru, Zona Norte de São Paulo. Cartão de visita, adesivos, banners, wind banner, backdrop, panfletos, brindes e papelaria. Orçamento rápido pelo WhatsApp.">
+<meta name="keywords" content="gráfica zona norte sp, gráfica carandiru, gráfica vila guilherme, gráfica santana, cartão de visita são paulo, wind banner, adesivo, banner, backdrop, panfletos, comunicação visual">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Supra Visual Print | Gráfica e Comunicação Visual">
+<meta property="og:description" content="Cartões, adesivos, banners, wind banners, brindes e papelaria com acabamento de qualidade. Orçamento pelo WhatsApp.">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","additionalType":"https://schema.org/PrintShop","name":"Supra Visual Print","url":"https://supra-visual-print.pages.dev/","image":"https://supra-visual-print.pages.dev/mark.png","alternateName":"Gráfica Supra","description":"Gráfica e comunicação visual: cartões de visita, adesivos, banners, wind banners, backdrop, panfletos, brindes e papelaria.","telephone":"+55-11-93492-1327","address":{"@type":"PostalAddress","streetAddress":"Rua Chico Pontes, 84 - Ap 06","addressLocality":"São Paulo","addressRegion":"SP","postalCode":"02067-000","addressCountry":"BR"},"areaServed":"São Paulo","sameAs":["https://www.instagram.com/grafica_supra/","https://www.facebook.com/grafiasupra"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Produtos gráficos","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cartão de visita"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Adesivos e rótulos"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Banners, faixas e wind banner"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Backdrop"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Panfletos e folders"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Calendários"}}]}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap">
+<style>
+/* VOICE occasion: print-shop website after the client's reference (light, airy, pastel glow, rounded cards, one dark curved band)
+   IDEA a press sheet: CMYK dots and registration marks as small details across the page
+   PICTURE hero mock-up of printed pieces (open folder, Supra business cards, sticker) on a pastel glow
+   COLOUR white/lavender ground, brand navy #2c2a5e ink and dark band, violet #5b3fd0 accent, process cyan/magenta/yellow for icons
+   TYPE Outfit 700/800 display + Outfit 400 text
+   LAYOUT reference order: topbar, nav, hero, trust row, why us, carousel, ribbons, dark steps band, featured, catalog, works, quote, footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12112a);--bg2:light-dark(#f6f4fd,#191837);--ink:light-dark(#17163a,#eeecff);--soft:light-dark(#5e5c7e,#b5b2d6);--line:light-dark(#e6e3f3,#2f2d58);--card:light-dark(#ffffff,#1d1c3f);--mock:light-dark(#dedce8,#2a2950);--navy:#2c2a5e;--dark:#1b1a3a;--acc:#5b3fd0;--acc2:light-dark(#5b3fd0,#a594ff);--c:#2a9fd8;--m:#9a3f91;--y:#ecc52c;--wa:#1f9d55}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Outfit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.8vw,44px)}h2 em,h1 em{font-style:normal;color:var(--acc2)}
+a{color:inherit}img{max-width:100%}
+.band{padding-block:clamp(48px,6vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin-inline:auto}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--acc2);background:color-mix(in srgb,var(--acc) 12%,transparent);padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:600 16px Outfit,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;background:var(--acc);color:#fff;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn.wa{background:var(--wa)}.btn.light{background:#fff;color:var(--navy)}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.center{text-align:center}.center h2{max-width:18ch;margin-inline:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<style>
+/* animações */
+#loader{position:fixed;inset:0;z-index:9999;background:var(--dark);display:grid;place-items:center;transition:opacity .6s ease,visibility .6s;animation:ldfail 0s 5s forwards}
+#loader.done{opacity:0;visibility:hidden}
+@keyframes ldfail{to{opacity:0;visibility:hidden}}
+.ld{display:grid;justify-items:center;gap:18px;color:#fff}
+.ld img{width:96px;height:auto;animation:ldpop .9s cubic-bezier(.2,1.4,.4,1) both,ldspin 2.4s .9s ease-in-out infinite}
+.ld b{font:800 40px/1 Outfit,sans-serif;letter-spacing:-.03em;animation:ldup .7s .35s both}
+.ld small{font:500 11px Outfit,sans-serif;letter-spacing:.35em;color:#c9c7e8;margin-top:-10px;animation:ldup .7s .5s both}
+.ld .cm{display:flex;gap:10px}.ld .cm i{width:14px;height:14px;border-radius:50%;animation:ldb 1s ease-in-out infinite}
+.ld .cm i:nth-child(1){background:#2a9fd8}.ld .cm i:nth-child(2){background:#9a3f91;animation-delay:.12s}.ld .cm i:nth-child(3){background:#ecc52c;animation-delay:.24s}.ld .cm i:nth-child(4){background:#fff;animation-delay:.36s}
+.ld .bar{width:180px;height:4px;border-radius:4px;background:#ffffff22;overflow:hidden}.ld .bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,#2a9fd8,#9a3f91,#ecc52c);transition:width .3s}
+@keyframes ldpop{from{opacity:0;transform:scale(.4) rotate(-40deg)}to{opacity:1;transform:none}}
+@keyframes ldspin{50%{transform:rotate(8deg) scale(1.05)}}
+@keyframes ldup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes ldb{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.js .in1,.js .in2,.js .in3,.js .in4{opacity:0}
+.go .in1,.go .in2,.go .in3,.go .in4{animation:ldup .8s cubic-bezier(.2,.8,.2,1) both}
+.go .in2{animation-delay:.15s}.go .in3{animation-delay:.3s}.go .in4{animation-delay:.45s}
+.go .hero-art{animation:artin 1s .25s cubic-bezier(.2,.8,.2,1) both}
+@keyframes artin{from{opacity:0;transform:translateX(40px) scale(.96)}to{opacity:1;transform:none}}
+.hero-art .fl{animation:float 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.hero-art .fl2{animation:float 5s 1s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.hero-art .stk{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes float{50%{translate:0 -12px}}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.js .rv.on{opacity:1;transform:none}
+@keyframes mq{from{translate:0 0}to{translate:-50% 0}}
+.svc-card,.fp,.card,.piece{transition:transform .3s ease,box-shadow .3s ease}
+.svc-card:hover,.fp:hover,.card:hover,.piece:hover{transform:translateY(-6px);box-shadow:0 18px 40px #2c2a5e24}
+.steps i{animation:pulse 2.4s ease-in-out infinite}.steps div:nth-child(2) i{animation-delay:.4s}.steps div:nth-child(3) i{animation-delay:.8s}
+@keyframes pulse{50%{box-shadow:0 0 0 10px #ffffff14}}
+.dark svg.art{animation:float 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.js .rv,.js .in1,.js .in2,.js .in3,.js .in4{opacity:1;transform:none}#loader{display:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Vocês criam a arte ou preciso levar pronta?","acceptedAnswer":{"@type":"Answer","text":"Não fazemos criação de arte. Você envia a arte pronta para impressão e aprova a prova antes de imprimirmos."}},{"@type":"Question","name":"Em qual formato devo enviar o arquivo?","acceptedAnswer":{"@type":"Answer","text":"De preferência PDF em alta resolução. Também recebemos CDR e AI. Imagens em 300 dpi e cores em CMYK."}},{"@type":"Question","name":"Qual é o prazo de produção?","acceptedAnswer":{"@type":"Answer","text":"Depende do produto, da quantidade e do acabamento. Informamos o prazo junto com o orçamento."}},{"@type":"Question","name":"Como pedir um orçamento?","acceptedAnswer":{"@type":"Answer","text":"Pelo formulário do site, pelo WhatsApp (11) 93492-1327 ou pelo Instagram @grafica_supra."}}]}</script>
+</head>
+<body>
+<div id="loader" role="status" aria-label="Carregando"><div class="ld"><img src="mark-white.png" alt=""><b>Supra</b><small>VISUAL PRINT</small><div class="cm"><i></i><i></i><i></i><i></i></div><div class="bar"><span id="ldbar"></span></div></div></div>
+
+<style>
+.topbar{background:var(--navy);color:#d9d7f5;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding:9px max(5vw,16px)}
+.topbar a{text-decoration:none;color:#fff}.topbar span{display:flex;gap:20px;flex-wrap:wrap}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{height:40px;width:auto}
+.brand b{font-weight:800;font-size:25px;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+.brand small{display:block;font-size:9.5px;letter-spacing:.3em;font-weight:500;color:var(--soft)}
+.nav nav{display:flex;gap:2px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px;font-weight:500}
+.nav nav a:hover{color:var(--acc2)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.logo-dark{display:none}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .logo-light{display:none}:root:not([data-theme=light]) .logo-dark{display:block}}
+:root[data-theme=dark] .logo-light{display:none}:root[data-theme=dark] .logo-dark{display:block}
+@media(max-width:820px){.nav nav{display:none}.topbar .hide{display:none}}
+</style>
+<style>
+.promo{background:linear-gradient(90deg,#2a9fd8,#9a3f91 55%,#ecc52c);color:#fff;font-size:14px;font-weight:600}
+.promo .wrap{display:flex;align-items:center;justify-content:center;gap:10px 16px;flex-wrap:wrap;padding:8px 48px 8px max(5vw,16px);position:relative;text-align:center}
+.promo a{color:#fff;background:#ffffff2e;border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+.promo a:hover{background:#ffffff4a}
+.promo button{position:absolute;right:10px;top:50%;translate:0 -50%;width:34px;height:34px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.promo[hidden]{display:none}
+</style>
+<div class="promo" id="promo"><div class="wrap"><span>Calendários 2027 com a sua marca: garanta os seus antes da virada do ano</span><a href="#orcamento" data-p="Calendários e folhinhas">Pedir orçamento</a><button type="button" id="promoX" aria-label="Fechar aviso">×</button></div></div>
+<div class="topbar"><div class="wrap">
+  <span><a href="https://wa.me/5511934921327">WhatsApp +55 11 93492-1327</a><a class="hide" href="https://www.instagram.com/grafica_supra/">@grafica_supra</a></span>
+  <span class="hide">Orçamento rápido direto pelo WhatsApp</span>
+  <span><a href="https://heyzine.com/flip-book/8a28af1103.html">Catálogo digital</a></span>
+</div></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#inicio"><img class="logo-light" src="mark.png" alt=""><img class="logo-dark" src="mark-white.png" alt=""><span><b>Supra</b><small>VISUAL PRINT</small></span></a>
+  <nav aria-label="Seções"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#monte">Monte seu cartão</a><a href="#produtos">Produtos</a><a href="#trabalhos">Trabalhos</a><a href="#orcamento">Contato</a></nav>
+  <a class="btn hdr-cta" href="#orcamento">Pedir orçamento</a>
+  <button type="button" class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav"><i></i><i></i><i></i></button>
+</div>
+<nav class="mnav" id="mnav" aria-label="Menu"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#monte">Monte seu cartão</a><a href="#kits">Kits</a><a href="#duvidas">Dúvidas</a><a href="#produtos">Produtos</a><a href="#trabalhos">Trabalhos</a><a href="#orcamento">Contato</a><a class="btn wa" href="https://wa.me/5511934921327">Chamar no WhatsApp</a></nav>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(40% 60% at 8% 30%,color-mix(in srgb,#8fe3c8 45%,transparent),transparent 70%),radial-gradient(40% 60% at 92% 20%,color-mix(in srgb,#c7b8ff 60%,transparent),transparent 70%),radial-gradient(50% 50% at 60% 100%,color-mix(in srgb,#ffd2f0 45%,transparent),transparent 70%),var(--bg2)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,84px);font-weight:700;letter-spacing:-.035em;line-height:1}
+.hero h1 .l2{display:flex;align-items:center;gap:18px}
+.badge{width:clamp(78px,8vw,104px);aspect-ratio:1;flex:none}
+.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero p{font-size:18px;color:var(--soft);max-width:44ch;margin:22px 0 28px}
+.happy{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dots{display:flex}.dots i{width:34px;height:34px;border-radius:50%;border:3px solid var(--bg2);margin-left:-10px}.dots i:first-child{margin-left:0}
+.happy span{font-size:15px;color:var(--soft)}
+.hero-art{width:100%;height:auto;display:block}
+.trust{border-top:1px solid var(--line);margin-top:clamp(36px,5vw,64px);padding-top:26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.trust div{display:flex;gap:10px;align-items:center;font-size:15px;color:var(--soft)}
+.trust svg{flex:none;width:26px;height:26px;stroke:var(--ink);fill:none;stroke-width:1.6}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1 class="in1">Gráfica &amp;<span class="l2"><span class="badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="ring" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="60" cy="60" r="58" fill="var(--bg)"/><text font-size="11.5" font-weight="600" letter-spacing="2.6" fill="var(--ink)"><textPath href="#ring">SUPRA VISUAL PRINT • GRÁFICA • IMPRESSÃO •</textPath></text><circle cx="60" cy="60" r="24" fill="var(--navy)"/><circle cx="53" cy="55" r="6" fill="#2a9fd8"/><circle cx="67" cy="55" r="6" fill="#9a3f91"/><circle cx="60" cy="67" r="6" fill="#ecc52c"/></svg></span>Comunicação Visual</span></h1>
+      <p class="in2">Gráfica no Carandiru, Zona Norte de São Paulo. Cartões, adesivos, banners, wind banners, brindes e papelaria com acabamento de qualidade. Você envia a sua arte, a gente imprime, dá o acabamento e entrega.</p>
+      <div class="happy in3">
+        <a class="btn" href="#orcamento">Pedir orçamento</a>
+        <div class="dots" aria-hidden="true"><i style="background:#2a9fd8"></i><i style="background:#9a3f91"></i><i style="background:#ecc52c"></i><i style="background:#2c2a5e"></i></div>
+        <span>40 produtos no catálogo</span>
+      </div>
+    </div>
+    <svg class="hero-art" viewBox="0 0 600 470" role="img" aria-label="Folder aberto, cartões de visita da Supra e adesivo">
+      <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#2a9fd8"/><stop offset=".5" stop-color="#9a3f91"/><stop offset="1" stop-color="#ecc52c"/></linearGradient></defs>
+      <circle cx="320" cy="230" r="200" fill="#fff" opacity=".55"/>
+      <ellipse cx="300" cy="420" rx="230" ry="20" fill="#2c2a5e" opacity=".12"/>
+      <g class="fl"><g transform="translate(70 70) rotate(-6)">
+        <path d="M0 20L220 0V330L0 350Z" fill="#f4f3fb"/><path d="M220 0L440 20V350L220 330Z" fill="#ffffff"/>
+        <path d="M220 0V330" stroke="#d7d4ea" stroke-width="3"/>
+        <path d="M16 36L204 18V120L16 136Z" fill="#2c2a5e"/><path d="M16 136L204 120V128L16 144Z" fill="url(#g1)"/>
+        <circle cx="70" cy="80" r="26" fill="#fff" opacity=".9"/><path d="M110 68h70M110 86h52" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+        <g stroke="#c9c6df" stroke-width="6" stroke-linecap="round"><path d="M22 170h170M22 190h150M22 210h165M22 240h120M22 260h160M22 280h140"/></g>
+        <path d="M236 36L424 52V180L236 166Z" fill="#9a3f91" opacity=".9"/><circle cx="330" cy="110" r="38" fill="#ecc52c"/><circle cx="300" cy="120" r="24" fill="#2a9fd8" opacity=".85"/>
+        <g stroke="#c9c6df" stroke-width="6" stroke-linecap="round"><path d="M240 200l170 14M240 222l150 13M240 244l165 14M240 272l120 10"/></g>
+      </g>
+      </g><g class="fl2"><g transform="translate(330 250) rotate(8)">
+        <rect x="8" y="12" width="230" height="134" rx="10" fill="#1b1a3a" opacity=".25"/>
+        <rect x="0" y="0" width="230" height="134" rx="10" fill="#2c2a5e"/>
+        <rect x="0" y="122" width="230" height="12" fill="url(#g1)"/>
+        <image href="mark-white.png" x="24" y="30" width="70" height="58"/>
+        <text x="104" y="68" font-family="Outfit,sans-serif" font-weight="800" font-size="36" fill="#fff">Supra</text>
+        <text x="106" y="88" font-family="Outfit,sans-serif" font-weight="500" font-size="10" letter-spacing="3" fill="#d6d4f2">VISUAL PRINT</text>
+      </g>
+      </g><g transform="translate(470 70)"><g class="stk"><circle r="50" fill="#fff"/><circle r="50" fill="none" stroke="#e6e3f3" stroke-width="2"/><circle r="38" fill="url(#g1)"/><text text-anchor="middle" y="7" font-family="Outfit,sans-serif" font-weight="800" font-size="19" fill="#fff">Sticker</text></g></g>
+    </svg>
+  </div>
+  <div class="wrap trust in4">
+    <div><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 7l3 3"/></svg>Impressão da sua arte pronta</div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 9 19z"/></svg>Orçamento pelo WhatsApp</div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg>Acabamentos especiais</div>
+    <div><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 12l3 3 5-6"/></svg>Prova aprovada antes de imprimir</div>
+  </div>
+</section>
+
+<style>
+.why .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.collage{position:relative}
+.collage svg{width:100%;height:auto;display:block}
+.stat{position:absolute;left:0;bottom:6%;background:var(--card);border-radius:16px;padding:16px 22px;box-shadow:0 12px 30px #2c2a5e1f}
+.stat b{display:block;font-size:40px;font-weight:800;line-height:1}
+.stat span{font-size:14px;color:var(--soft)}
+.why p.lead{color:var(--soft);margin:18px 0 22px}
+.feat{display:grid;gap:18px}
+.feat div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px}
+.feat i{grid-row:span 2;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 12%,transparent)}
+.feat i svg{width:22px;height:22px;stroke:var(--acc2);fill:none;stroke-width:1.8}
+.feat h3{font-size:18px}.feat p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:860px){.why .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band why">
+  <div class="wrap">
+    <div class="collage rv">
+      <svg viewBox="0 0 520 440" aria-hidden="true">
+        <rect x="20" y="10" width="300" height="250" rx="18" fill="#f6c9cf"/>
+        <g transform="translate(80 50) rotate(-10)"><rect width="120" height="150" rx="10" fill="#fbe6e8"/><rect x="18" y="26" width="84" height="50" rx="8" fill="#9a3f91"/><path d="M18 96h84M18 112h60" stroke="#e3b7c0" stroke-width="7" stroke-linecap="round"/></g>
+        <g transform="translate(180 40) rotate(12)"><rect width="110" height="140" rx="10" fill="#ffffff"/><circle cx="55" cy="58" r="30" fill="#2a9fd8"/><path d="M20 112h70" stroke="#d7d4ea" stroke-width="7" stroke-linecap="round"/></g>
+        <rect x="200" y="170" width="300" height="250" rx="18" fill="#b9ece0"/>
+        <g transform="translate(240 210)"><rect width="100" height="130" rx="8" fill="#2c2a5e"/><rect x="0" y="96" width="100" height="10" fill="#ecc52c"/><circle cx="50" cy="48" r="22" fill="#fff"/></g>
+        <g transform="translate(320 230) rotate(10)"><rect width="110" height="140" rx="8" fill="#ffffff"/><rect x="14" y="16" width="82" height="60" rx="6" fill="#ecc52c"/><path d="M14 96h82M14 112h56" stroke="#d7d4ea" stroke-width="7" stroke-linecap="round"/></g>
+        <g transform="translate(270 360)"><circle r="26" fill="#9a3f91"/><circle cx="56" r="26" fill="#2a9fd8"/><circle cx="112" r="26" fill="#ecc52c"/></g>
+      </svg>
+      <div class="stat"><b>40</b><span>produtos no catálogo</span></div>
+    </div>
+    <div>
+      <span class="tag rv">Por que a Supra</span>
+      <h2 class="rv" style="--d:.08s">Motivos para <em>imprimir</em> com a gente</h2>
+      <p class="lead">Somos uma gráfica de comunicação visual e soluções gráficas na Zona Norte de São Paulo, pertinho de Santana, Vila Guilherme e Vila Maria. Do cartão de visita ao backdrop de evento, cuidamos da arte, da impressão e do acabamento para a sua marca aparecer do jeito certo.</p>
+      <div class="feat rv" style="--d:.15s">
+        <div><i><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg></i><h3>Acabamento que valoriza</h3><p>Laminação fosca, verniz localizado, cantos arredondados e cortes em formatos especiais.</p></div>
+        <div><i><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/></svg></i><h3>Sua arte, nossa impressão</h3><p>Envie a sua arte pronta e a gente cuida da impressão e do acabamento.</p></div>
+        <div><i><svg viewBox="0 0 24 24"><path d="M4 20l1.5-4A8 8 0 1 1 9 19z"/></svg></i><h3>Atendimento direto</h3><p>Orçamento, prova e combinação de entrega pelo WhatsApp, sem complicação.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.svc{background:var(--bg2)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 2px 8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.svc-card{flex:0 0 clamp(230px,24%,280px);scroll-snap-align:start;position:relative;background:var(--mock);border-radius:18px;aspect-ratio:4/5;overflow:hidden}
+.svc-card:nth-child(4n+3){background:#3c3a86}
+.svc-card svg{position:absolute;inset:0;width:100%;height:100%}
+.svc-card .num{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;background:var(--card);display:grid;place-items:center;font-weight:700;font-size:15px}
+.svc-card .lbl{position:absolute;left:14px;bottom:14px;right:14px;background:var(--card);border-radius:10px;padding:10px 14px;font-weight:600;font-size:15px}
+.railnav{display:flex;justify-content:center;gap:10px;margin-top:22px}
+.railnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.railnav button:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+</style>
+<section class="band svc" id="servicos">
+  <div class="wrap">
+    <div class="center rv"><span class="tag">Nossos serviços</span><h2>Soluções gráficas <em>sob medida</em> para o seu negócio</h2></div>
+    <div class="rail rv" style="--d:.15s" id="rail" tabindex="0" aria-label="Serviços"></div>
+    <div class="railnav"><button type="button" id="prev" aria-label="Anterior">‹</button><button type="button" id="next" aria-label="Próximo">›</button></div>
+  </div>
+</section>
+
+<style>
+.ribbons{position:relative;height:150px;overflow:hidden;background:var(--bg2)}
+.rb{position:absolute;left:-5%;width:110%;top:50%;margin-top:-22px;overflow:hidden;font-size:14px;font-weight:600;padding:11px 0}
+.rb .trk{display:flex;gap:28px;width:max-content;white-space:nowrap;animation:mq 60s linear infinite}
+.rb span{flex:none}
+.rb.a{transform:rotate(2.5deg);background:#fff;color:#5e5c7e;border-block:1px solid #e6e3f3;z-index:2;box-shadow:0 6px 18px #2c2a5e26}
+.rb.b{transform:rotate(-2.5deg);background:var(--acc);color:#fff;z-index:1}
+.rb.b .trk{animation-direction:reverse}
+</style>
+<div class="ribbons" aria-hidden="true"><div class="rb a"><div class="trk" id="rba"></div></div><div class="rb b"><div class="trk" id="rbb"></div></div></div>
+
+<style>
+.dark{background:var(--dark);color:#fff;border-radius:50% 50% 50% 50% / 90px 90px 90px 90px;margin-inline:-6vw;padding-inline:calc(6vw + max(5vw,16px));padding-block:clamp(80px,9vw,130px)}
+.dark .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.dark p{color:#c9c7e8}
+.dark svg.art{width:100%;height:auto;display:block}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:44px 0 clamp(56px,7vw,96px)}
+.steps div{display:grid;grid-template-columns:54px minmax(0,1fr);gap:4px 14px}
+.steps i{grid-row:span 2;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:20px;color:#1b1a3a}
+.steps h3{font-size:18px}.steps p{margin:0;font-size:15px}
+@media(max-width:860px){.dark .row{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.dark{border-radius:50% 50% 50% 50% / 40px 40px 40px 40px}}
+</style>
+<section class="dark" id="como">
+  <div class="wrap">
+    <div class="row rv">
+      <div><h2>A Supra facilita seu pedido em 3 passos</h2><p>Você conta o que precisa, aprova a arte e recebe pronto. A gente acompanha cada etapa pelo WhatsApp.</p></div>
+      <svg class="art" viewBox="0 0 420 260" aria-hidden="true">
+        <circle cx="300" cy="120" r="110" fill="#2c2a5e"/>
+        <g transform="translate(60 40) rotate(-8)"><path d="M0 10L100 0V190L0 200Z" fill="#9a3f91"/><path d="M100 0L200 10V200L100 190Z" fill="#fff"/><path d="M200 10L300 0V190L200 200Z" fill="#2a9fd8"/><circle cx="50" cy="70" r="26" fill="#ecc52c"/><path d="M120 40h60M120 60h50M120 80h60M120 120h40" stroke="#d7d4ea" stroke-width="7" stroke-linecap="round"/><path d="M220 50h60M220 70h40" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/><rect x="216" y="110" width="68" height="60" rx="6" fill="#fff" opacity=".9"/></g>
+      </svg>
+    </div>
+    <div class="steps rv">
+      <div><i style="background:#8fe3c8">1</i><h3>Escolha o produto</h3><p>Veja o catálogo e diga quantidade, tamanho e acabamento.</p></div>
+      <div><i style="background:#c7b8ff">2</i><h3>Envie a arte e aprove</h3><p>Mande a sua arte pronta. Você aprova a prova antes da impressão.</p></div>
+      <div><i style="background:#ecc52c">3</i><h3>Receba pronto</h3><p>Imprimimos, finalizamos e combinamos a entrega ou retirada.</p></div>
+    </div>
+    <div class="row rv">
+      <svg class="art" viewBox="0 0 420 240" aria-hidden="true">
+        <rect x="0" y="20" width="130" height="200" rx="14" fill="#ecc52c"/><g transform="translate(22 70) rotate(-8)"><rect width="90" height="54" rx="5" fill="#2c2a5e"/><rect y="46" width="90" height="8" fill="#2a9fd8"/></g><g transform="translate(22 130) rotate(6)"><rect width="90" height="54" rx="5" fill="#fff"/></g>
+        <rect x="145" y="0" width="130" height="220" rx="14" fill="#2a9fd8"/><g transform="translate(175 30)"><circle cx="35" cy="35" r="32" fill="#fff"/><circle cx="35" cy="35" r="20" fill="#9a3f91"/><circle cx="40" cy="110" r="28" fill="#fff"/><circle cx="40" cy="110" r="16" fill="#ecc52c"/></g>
+        <rect x="290" y="30" width="130" height="200" rx="14" fill="#f4f3fb"/><g transform="translate(316 66)"><rect width="78" height="110" rx="6" fill="#9a3f91"/><path d="M12 80h54M12 94h40" stroke="#fff" stroke-width="6" stroke-linecap="round"/></g>
+      </svg>
+      <div><h2>Vai pedir em grande quantidade?</h2><p>Panfletos, adesivos, cartões e brindes para campanhas, eventos e lojas. Conte a quantidade e o prazo que a gente monta o melhor orçamento para você.</p><a class="btn light" href="#orcamento" style="margin-top:12px">Falar sobre o pedido</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.feat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.fp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 12px 18px;text-align:center}
+.fp .ph{background:var(--bg2);border-radius:12px;aspect-ratio:1;display:block;overflow:hidden}
+.fp .ph svg{width:100%;height:100%;display:block}
+.fp h3{font-size:18px;margin:14px 0 4px}.fp p{margin:0 0 12px;font-size:14px;color:var(--soft)}
+.fp button{min-height:42px;padding:0 18px;border-radius:999px;border:1.5px solid var(--acc);background:transparent;color:var(--acc2);font:600 14px Outfit,sans-serif;cursor:pointer}
+.fp button:hover{background:var(--acc);color:#fff}
+@media(max-width:860px){.feat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="destaques">
+  <div class="wrap">
+    <div class="center rv"><span class="tag">Mais pedidos</span><h2>Produtos <em>em destaque</em> para a sua marca</h2></div>
+    <div class="feat-grid" id="featg"></div>
+  </div>
+</section>
+
+<style>
+.sim{background:radial-gradient(40% 60% at 100% 0%,color-mix(in srgb,#c7b8ff 50%,transparent),transparent 70%),radial-gradient(40% 50% at 0% 100%,color-mix(in srgb,#8fe3c8 40%,transparent),transparent 70%),var(--bg2)}
+.sim-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px 48px;align-items:start;margin-top:34px}
+.stage{position:sticky;top:96px;display:grid;justify-items:center;gap:18px;padding:clamp(24px,4vw,48px) 16px;border-radius:24px;background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--ink) 4%,transparent) 0 2px,transparent 2px 14px),var(--card);border:1px solid var(--line)}
+.flip{width:min(100%,440px);perspective:1200px}
+.flip.sq{width:min(100%,300px)}
+.cardx{position:relative;width:100%;aspect-ratio:9/5;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,.8,.3,1)}
+.flip.sq .cardx{aspect-ratio:1}
+.cardx.back{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r,8px);overflow:hidden;box-shadow:0 22px 44px #1b1a3a40,0 2px 4px #1b1a3a30;padding:8% 9%;display:flex;flex-direction:column;justify-content:center;background:var(--cb);color:var(--ct)}
+.face.b{transform:rotateY(180deg);justify-content:flex-end;gap:6px}
+.face .lg{width:clamp(46px,14%,64px);aspect-ratio:1;border-radius:50%;background:var(--ca);color:var(--cb);display:grid;place-items:center;font-weight:800;font-size:clamp(20px,5vw,28px);margin-bottom:10px;position:relative;overflow:hidden}
+.face .nm{font-weight:800;font-size:clamp(20px,5.2vw,30px);line-height:1.05;letter-spacing:-.02em;position:relative;overflow-wrap:anywhere}
+.face .cg{font-size:clamp(12px,3vw,15px);opacity:.8;margin-top:6px;overflow-wrap:anywhere}
+.face .strip{position:absolute;left:0;right:0;bottom:0;height:7%;background:var(--cs)}
+.face .ln{font-size:clamp(12px,3.2vw,15px);display:flex;gap:8px;align-items:center;overflow-wrap:anywhere}
+.face .ln i{width:8px;height:8px;border-radius:50%;background:var(--ca);flex:none}
+.face .qr{position:absolute;top:10%;right:9%;width:22%;aspect-ratio:1;background:repeating-conic-gradient(var(--ct) 0 25%,transparent 0 50%) 0 0/25% 25%;border:5px solid var(--cb);outline:2px solid var(--ct);opacity:.85}
+.glossy .face::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#ffffff00 30%,#ffffff55 45%,#ffffff00 60%);pointer-events:none}
+.matte .face{filter:saturate(.92)}
+.spot .nm,.spot .lg{background-image:linear-gradient(110deg,transparent 35%,#ffffffaa 50%,transparent 65%);background-size:250% 100%;background-repeat:no-repeat;-webkit-background-clip:text;animation:shine 3.2s ease-in-out infinite}
+.spot .lg{-webkit-background-clip:border-box;background-color:var(--ca)}
+@keyframes shine{0%{background-position:150% 0}60%,100%{background-position:-50% 0}}
+.stage .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.stage .meta{font-size:14px;color:var(--soft);text-align:center}
+.ctl{display:grid;gap:18px}
+.ctl fieldset{border:0;margin:0;padding:0;display:grid;gap:8px}
+.ctl legend,.ctl label>span{font-size:14px;font-weight:600;margin-bottom:6px;display:block}
+.ctl input[type=text],.ctl input[type=tel],.ctl select{width:100%;font:16px Outfit,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:48px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.sw{display:flex;gap:10px;flex-wrap:wrap}
+.sw button{width:48px;height:48px;border-radius:50%;border:3px solid var(--card);outline:2px solid var(--line);cursor:pointer;position:relative}
+.sw button[aria-pressed=true]{outline:3px solid var(--acc)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts label{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);cursor:pointer;font-size:15px}
+.opts input{accent-color:#5b3fd0;width:18px;height:18px;margin:0}
+.opts label:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
+.ghost{background:transparent!important;color:var(--ink)!important;border:1.5px solid var(--line)!important}
+@media(max-width:860px){.sim-grid{grid-template-columns:minmax(0,1fr)}.stage{position:sticky;top:64px;z-index:5;padding:16px}.flip{width:min(100%,330px)}.flip.sq{width:min(100%,200px)}.stage .meta{display:none}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.stage .acts .btn{min-height:42px;padding:0 16px;font-size:14px}}
+</style>
+<section class="band sim" id="monte">
+  <div class="wrap">
+    <div class="center rv"><span class="tag">Experimente agora</span><h2>Monte o seu <em>cartão de visita</em></h2><p style="color:var(--soft);max-width:56ch;margin:14px auto 0">Escolha as cores, o formato e o acabamento e veja como fica na hora. Quando gostar, mande para a gente pelo WhatsApp.</p></div>
+    <div class="sim-grid">
+      <div class="stage rv">
+        <div class="flip" id="flip"><div class="cardx" id="cardx">
+          <div class="face f"><div class="lg" id="pvL">S</div><div class="nm" id="pvN"></div><div class="cg" id="pvC"></div><div class="strip"></div></div>
+          <div class="face b"><div class="qr" aria-hidden="true"></div><div class="ln"><i></i><span id="pvT"></span></div><div class="ln"><i></i><span id="pvI"></span></div><div class="ln"><i></i><span id="pvE"></span></div><div class="strip"></div></div>
+        </div></div>
+        <div class="acts"><button type="button" class="btn ghost" id="turn">Ver o verso</button><a class="btn wa" id="simSend" href="https://wa.me/5511934921327">Quero este cartão</a></div>
+        <p class="meta" id="pvMeta"></p>
+      </div>
+      <form class="ctl rv" id="simF" style="--d:.12s" onsubmit="return false">
+        <div class="two">
+          <label><span>Nome ou empresa</span><input type="text" id="sN" value="Doces da Ana" maxlength="34"></label>
+          <label><span>Cargo ou ramo</span><input type="text" id="sC" value="Confeitaria artesanal" maxlength="40"></label>
+          <label><span>Telefone</span><input type="tel" id="sT" value="(11) 99999-0000" maxlength="20"></label>
+          <label><span>Instagram</span><input type="text" id="sI" value="@docesdaana" maxlength="30"></label>
+        </div>
+        <label><span>Endereço ou site (opcional)</span><input type="text" id="sE" value="Zona Norte, São Paulo" maxlength="44"></label>
+        <fieldset><legend>Cores</legend><div class="sw" id="sw"></div></fieldset>
+        <fieldset><legend>Formato</legend><div class="opts">
+          <label><input type="radio" name="fmt" value="Retangular 9 x 5 cm" checked> Retangular 9 x 5</label>
+          <label><input type="radio" name="fmt" value="Quadrado 5 x 5 cm"> Quadrado 5 x 5</label>
+        </div></fieldset>
+        <fieldset><legend>Acabamento</legend><div class="opts">
+          <label><input type="radio" name="lam" value="Laminação fosca" checked> Laminação fosca</label>
+          <label><input type="radio" name="lam" value="Laminação brilho"> Laminação brilho</label>
+          <label><input type="checkbox" id="sV" checked> Verniz localizado</label>
+          <label><input type="checkbox" id="sR"> Cantos arredondados</label>
+        </div></fieldset>
+        <label><span>Quantidade</span><select id="sQ"><option>500 unidades</option><option selected>1000 unidades</option><option>2000 unidades</option><option>5000 unidades</option><option>Outra quantidade</option></select></label>
+        <p style="margin:0;font-size:13px;color:var(--soft)">Os dados preenchidos são só um exemplo e a prévia serve para você visualizar a ideia. Para imprimir, você envia a arte pronta.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.kit{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden}
+.kit::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--k)}
+.kit h3{font-size:22px}
+.kit p{margin:0;color:var(--soft);font-size:15px}
+.kit ul{margin:4px 0 8px;padding:0;list-style:none;display:grid;gap:8px;flex:1}
+.kit li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.kit li::before{content:"";width:18px;height:18px;flex:none;margin-top:2px;border-radius:50%;background:color-mix(in srgb,var(--k) 22%,transparent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12l4 4 8-8' fill='none' stroke='%232c2a5e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.kit .btn{align-self:flex-start}
+@media(max-width:860px){.kits{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="kits">
+  <div class="wrap">
+    <div class="center rv"><span class="tag">Kits prontos</span><h2>Tudo o que o seu <em>negócio</em> precisa de uma vez</h2></div>
+    <div class="kits">
+      <article class="kit rv" style="--k:#2a9fd8"><h3>Abertura de loja</h3><p>Para começar com a marca aparecendo em todo lugar.</p><ul><li>Cartões de visita</li><li>Banner ou fachada em lona</li><li>Adesivos para vitrine e embalagens</li><li>Panfletos para divulgar a inauguração</li><li>Wind banner na calçada</li></ul><button type="button" class="btn" data-kit="Abertura de loja: cartões de visita, banner/fachada, adesivos, panfletos e wind banner">Orçar este kit</button></article>
+      <article class="kit rv" style="--k:#9a3f91;--d:.1s"><h3>Eventos</h3><p>Para feiras, congressos, festas e ações promocionais.</p><ul><li>Backdrop em lona com ilhós</li><li>Crachás, credenciais e cordões</li><li>X banner ou banner indoor</li><li>Camisetas ou abadás</li><li>Folders para distribuir</li></ul><button type="button" class="btn" data-kit="Eventos: backdrop, crachás/credenciais/cordões, X banner, camisetas/abadás e folders">Orçar este kit</button></article>
+      <article class="kit rv" style="--k:#ecc52c;--d:.2s"><h3>Delivery e restaurante</h3><p>Para a sua marca chegar junto com cada pedido.</p><ul><li>Adesivos para lacre e embalagem</li><li>Forro de bandeja</li><li>Cartão fidelidade</li><li>Ímã de geladeira com o telefone</li><li>Cardápio ou panfletos</li></ul><button type="button" class="btn" data-kit="Delivery e restaurante: adesivos/lacres, forro de bandeja, cartão fidelidade, ímã de geladeira e cardápio/panfletos">Orçar este kit</button></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.cat{background:var(--bg2)}
+.cat-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+.cat-head p{margin:10px 0 0;color:var(--soft);max-width:54ch}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px;align-items:center}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Outfit,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.search{min-height:44px;flex:1 1 220px;max-width:320px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:16px Outfit,sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--card);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line)}
+.card .n{font-size:13px;color:var(--soft);display:flex;align-items:center;gap:8px}
+.card .n i{width:10px;height:10px;border-radius:50%}
+.card h3{font-size:18px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.card button{align-self:flex-start;margin-top:8px;min-height:40px;padding:0 14px;border-radius:999px;border:0;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc2);font:600 14px Outfit,sans-serif;cursor:pointer}
+.card button:hover{background:var(--acc);color:#fff}
+.empty{padding:28px;text-align:center;color:var(--soft);background:var(--card);border-radius:16px;grid-column:1/-1}
+</style>
+<section class="band cat" id="produtos">
+  <div class="wrap">
+    <div class="cat-head rv">
+      <div><span class="tag">Catálogo completo</span><h2>Todos os nossos <em>produtos</em></h2><p>Os 40 itens do catálogo. Filtre por tipo ou busque pelo nome e peça o orçamento direto do card.</p></div>
+      <a class="btn" href="https://heyzine.com/flip-book/8a28af1103.html">Abrir catálogo digital</a>
+    </div>
+    <div class="tools" role="group" aria-label="Filtrar produtos"><span id="chips" style="display:contents"></span><input id="q" class="search" type="search" placeholder="Buscar produto" aria-label="Buscar produto"></div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button type="button" class="btn" id="more">Ver todos os 40 produtos</button></div>
+  </div>
+</section>
+
+<style>
+.works{position:relative;overflow:hidden}
+.water{position:absolute;left:0;right:0;top:clamp(20px,3vw,40px);text-align:center;font-weight:800;font-size:clamp(60px,12vw,170px);letter-spacing:.04em;line-height:1;color:transparent;-webkit-text-stroke:1.5px color-mix(in srgb,var(--acc) 22%,transparent);white-space:nowrap;pointer-events:none}
+.works .center{position:relative}
+.wk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px;position:relative}
+.piece{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.piece svg{display:block;width:100%;height:auto;aspect-ratio:16/10}
+.piece div{padding:18px 20px 22px}
+.piece h3{font-size:19px;margin-bottom:6px}.piece p{margin:0;color:var(--soft);font-size:15px}
+.clients{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 36px;margin-top:40px;color:var(--soft);font-weight:700;font-size:18px}
+.clients span{opacity:.75}
+@media(max-width:860px){.wk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band works" id="trabalhos">
+  <div class="water" aria-hidden="true">TRABALHOS</div>
+  <div class="wrap">
+    <div class="center rv"><span class="tag">Do nosso Instagram</span><h2>Cartões que <em>ninguém</em> joga fora</h2></div>
+    <div class="wk">
+      <article class="piece rv"><svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#ece9f7"/><ellipse cx="160" cy="168" rx="120" ry="10" fill="#00000022"/><rect x="70" y="40" width="180" height="114" rx="16" fill="#151515"/><path d="M160 66l14 22-14 22-14-22z" fill="#c9a548"/><rect x="112" y="122" width="96" height="6" rx="3" fill="#c9a548"/></svg><div><h3>Laminação fosca e verniz localizado</h3><p>Cartão para uma clínica de quiropraxia, com verniz realçando a marca e dois cantos arredondados.</p></div></article>
+      <article class="piece rv"><svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#ece9f7"/><ellipse cx="160" cy="170" rx="130" ry="10" fill="#00000022"/><path d="M30 70Q30 52 48 52H136Q152 52 156 66Q160 74 164 66Q168 52 184 52H272Q290 52 290 70V118Q290 150 258 150H212Q180 150 172 120Q166 104 160 104Q154 104 148 120Q140 150 108 150H62Q30 150 30 118Z" fill="#ef7e72"/><path d="M48 72H136V118Q136 134 120 134H64Q48 134 48 118Z" fill="#7fd0ef"/><path d="M184 72H272V118Q272 134 256 134H200Q184 134 184 118Z" fill="#7fd0ef"/><path d="M60 104q14-14 28 0t28 0" fill="none" stroke="#9a3f91" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Corte em formato de óculos</h3><p>Cartão para uma ótica: o próprio cartão virou a peça mais lembrada da marca.</p></div></article>
+      <article class="piece rv"><svg viewBox="0 0 320 200" aria-hidden="true"><rect width="320" height="200" fill="#ece9f7"/><ellipse cx="160" cy="172" rx="110" ry="10" fill="#00000022"/><rect x="82" y="48" width="156" height="110" rx="22" fill="#3a3a3a"/><rect x="118" y="34" width="52" height="22" rx="6" fill="#3a3a3a"/><circle cx="160" cy="104" r="40" fill="#5a5a5a"/><path d="M100 92q10-26 40-26h44q32 0 40 26v14H100z" fill="#e8504c"/><rect x="108" y="88" width="104" height="18" rx="4" fill="#fff" opacity=".9"/><path d="M96 124h128l-10 30H106z" fill="#6b3f2a"/></svg><div><h3>Recorte no formato da marca</h3><p>Cartão para uma clínica veterinária, recortado em forma de câmera, nas cores da marca.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 56px;align-items:start}
+.faq p.lead{color:var(--soft);margin:14px 0 22px}
+.qa{display:grid;gap:10px}
+.qa details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px}
+.qa summary{list-style:none;cursor:pointer;padding:18px 34px 18px 0;font-weight:600;font-size:17px;position:relative}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";position:absolute;right:0;top:50%;translate:0 -50%;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 12%,transparent);color:var(--acc2);font-size:20px;transition:rotate .25s}
+.qa details[open] summary::after{rotate:45deg}
+.qa details p{margin:0 0 18px;color:var(--soft)}
+@media(max-width:860px){.faq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="duvidas">
+  <div class="wrap faq">
+    <div class="rv"><span class="tag">Dúvidas frequentes</span><h2>Perguntas que a gente <em>mais recebe</em></h2><p class="lead">Não achou sua dúvida aqui? Chama no WhatsApp que a gente responde rapidinho.</p><a class="btn wa" href="https://wa.me/5511934921327">Tirar dúvida no WhatsApp</a></div>
+    <div class="qa rv" style="--d:.1s">
+      <details open><summary>Vocês criam a arte ou preciso levar pronta?</summary><p>A arte precisa vir pronta. Não fazemos criação de arte: você envia o arquivo pronto para impressão e aprova a prova antes de imprimirmos.</p></details>
+      <details><summary>Em qual formato devo enviar o arquivo?</summary><p>De preferência em PDF em alta resolução. Também recebemos arquivos do CorelDRAW (CDR) e do Illustrator (AI). Para imagens, use 300 dpi e cores em CMYK.</p></details>
+      <details><summary>O que é sangria e margem de segurança?</summary><p>A sangria é uma sobra de cerca de 3 mm da arte além da linha de corte, para não ficar filete branco na borda. A margem de segurança é manter textos e logos a pelo menos 5 mm do corte. Se tiver dúvida, a gente confere o arquivo para você.</p></details>
+      <details><summary>Qual é o prazo de produção?</summary><p>Depende do produto, da quantidade e do acabamento. Informamos o prazo junto com o orçamento, e se você tem uma data, é só avisar que a gente vê o que dá para fazer.</p></details>
+      <details><summary>Vocês entregam ou eu retiro?</summary><p>Combinamos com você no orçamento. Estamos na Rua Chico Pontes, 84, no Carandiru, Zona Norte de São Paulo.</p></details>
+      <details><summary>Qual acabamento escolher para o cartão de visita?</summary><p>A laminação fosca deixa o cartão elegante e agradável ao toque. A laminação brilho realça as cores. O verniz localizado dá brilho só em partes da arte, como o logo. Experimente as combinações no simulador acima.</p></details>
+      <details><summary>Como pedir um orçamento?</summary><p>Pelo formulário abaixo, pelo WhatsApp (11) 93492-1327 ou pelo Direct do Instagram @grafica_supra. Diga o produto, a quantidade e o tamanho.</p></details>
+    </div>
+  </div>
+</section>
+
+<style>
+.quote{background:radial-gradient(45% 60% at 0% 0%,color-mix(in srgb,#c7b8ff 45%,transparent),transparent 70%),radial-gradient(45% 60% at 100% 100%,color-mix(in srgb,#8fe3c8 40%,transparent),transparent 70%),var(--bg2)}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 56px;align-items:start}
+.quote .lead p{color:var(--soft);margin:14px 0 0;max-width:42ch}
+.form{background:var(--card);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px;box-shadow:0 20px 50px #2c2a5e14;border:1px solid var(--line)}
+.form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.form .full{grid-column:1/-1}
+.form input,.form select,.form textarea{font:16px Outfit,sans-serif;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);min-height:48px}
+.form textarea{min-height:90px;resize:vertical}
+.radios{display:flex;gap:18px;flex-wrap:wrap}
+.radios label{flex-direction:row;align-items:center;gap:8px;font-weight:400;font-size:15px}
+.radios input{min-height:auto;width:20px;height:20px;accent-color:#5b3fd0}
+.preview{grid-column:1/-1;background:color-mix(in srgb,var(--wa) 10%,var(--card));border-radius:12px;padding:12px 14px;font-size:14px;white-space:pre-wrap}
+.form .row{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn.copy{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.note{font-size:13px;color:var(--soft)}
+.side{display:grid;gap:10px;margin-top:26px}
+.side a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:15px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none}
+.side a:hover{border-color:var(--acc)}
+.side span{color:var(--soft);font-size:14px}
+@media(max-width:860px){.quote .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band quote" id="orcamento">
+  <div class="wrap">
+    <div class="lead rv">
+      <span class="tag">Orçamento</span>
+      <h2>Peça seu <em>orçamento</em> em 1 minuto</h2>
+      <p>Preencha o que souber. A mensagem já sai pronta para o nosso WhatsApp, é só enviar.</p>
+      <div class="side">
+        <a href="https://wa.me/5511934921327"><b>WhatsApp</b><span>+55 11 93492-1327</span></a>
+        <a href="https://www.instagram.com/grafica_supra/"><b>Instagram</b><span>@grafica_supra</span></a>
+        <a href="https://www.facebook.com/grafiasupra"><b>Facebook</b><span>/grafiasupra</span></a>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Chico+Pontes+84+S%C3%A3o+Paulo+SP+02067-000"><b>Endereço</b><span>Rua Chico Pontes, 84, Ap 06, São Paulo, SP</span></a>
+      </div>
+    </div>
+    <form class="form rv" style="--d:.15s" id="f" novalidate>
+      <label class="full">Produto<select id="fp"></select></label>
+      <label>Quantidade<input id="fq" placeholder="Ex.: 1000 unidades"></label>
+      <label>Tamanho ou medida<input id="fs" placeholder="Ex.: 9 x 5 cm, 2 x 1 m"></label>
+      <p class="full" style="margin:0;font-size:14px;color:var(--soft)">A arte deve ser enviada pronta para impressão (de preferência em PDF). Você pode mandar o arquivo junto com a mensagem no WhatsApp.</p>
+      <label>Seu nome<input id="fn" autocomplete="name"></label>
+      <label>Prazo desejado<input id="fd" placeholder="Ex.: até sexta"></label>
+      <label class="full">Detalhes<textarea id="fm" placeholder="Acabamento, papel, cores, ideia da arte..."></textarea></label>
+      <div class="preview" id="pv" aria-live="polite"></div>
+      <div class="row rv"><a class="btn wa" id="send" href="https://wa.me/5511934921327">Enviar pelo WhatsApp</a><button type="button" class="btn copy" id="cp">Copiar mensagem</button><span class="note" id="cpn"></span></div>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--dark);color:#c9c7e8}
+.foot .cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:36px;border-bottom:1px solid #ffffff1f}
+.foot .cta h2{color:#fff;font-size:clamp(26px,3vw,36px)}
+.cols{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr));gap:28px;padding-top:36px}
+.cols h3{color:#fff;font-size:17px;margin-bottom:12px}
+.cols a{display:block;text-decoration:none;padding:4px 0;font-size:15px}.cols a:hover{color:#fff}
+.cols p{font-size:15px;margin:12px 0 0;max-width:32ch}
+.foot .brand b{color:#fff}.foot .brand small{color:#c9c7e8}
+.copy-line{margin-top:32px;padding-top:20px;border-top:1px solid #ffffff1f;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot .cmyk{display:flex;gap:6px}.foot .cmyk i{width:14px;height:14px;border-radius:50%}
+@media(max-width:860px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot" id="contato">
+  <div class="wrap">
+    <div class="cta rv"><h2>Pronto para imprimir sua ideia?</h2><a class="btn wa" href="https://wa.me/5511934921327">Chamar no WhatsApp</a></div>
+    <div class="cols">
+      <div><a class="brand" href="#inicio"><img src="mark-white.png" alt=""><span><b>Supra</b><small>VISUAL PRINT</small></span></a><p>Comunicação visual e soluções gráficas. Elevando design e impressões à excelência.</p></div>
+      <div><h3>Produtos</h3><a href="#produtos">Cartões de visita</a><a href="#produtos">Adesivos e rótulos</a><a href="#produtos">Banners e wind banners</a><a href="#produtos">Brindes</a></div>
+      <div><h3>A Supra</h3><a href="#servicos">Serviços</a><a href="#como">Como pedir</a><a href="#trabalhos">Trabalhos</a><a href="https://heyzine.com/flip-book/8a28af1103.html">Catálogo digital</a></div>
+      <div><h3>Contato</h3><a href="https://wa.me/5511934921327">+55 11 93492-1327</a><a href="https://www.instagram.com/grafica_supra/">@grafica_supra</a><a href="https://www.facebook.com/grafiasupra">Facebook</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Chico+Pontes+84+S%C3%A3o+Paulo+SP+02067-000">Rua Chico Pontes, 84, Ap 06<br>São Paulo, SP, 02067-000</a></div>
+    </div>
+    <div class="copy-line"><span>© 2026 Supra Visual Print · <a href="#privacidade" id="privLink" style="color:inherit">Política de privacidade</a> · <button type="button" id="ckOpen" style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookies</button></span><span class="cmyk" aria-hidden="true"><i style="background:#2a9fd8"></i><i style="background:#9a3f91"></i><i style="background:#ecc52c"></i><i style="background:#fff"></i></span></div>
+  </div>
+</footer>
+
+<style>
+/* computador e celular */
+.burger,.fab,.more,.nav .mnav{display:none}
+.burger{width:46px;height:46px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
+.burger i{display:block;width:20px;height:2px;border-radius:2px;background:var(--ink);transition:transform .25s,opacity .25s}
+.burger[aria-expanded=true] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.burger[aria-expanded=true] i:nth-child(2){opacity:0}.burger[aria-expanded=true] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{flex-direction:column;padding:8px max(5vw,16px) 18px;border-top:1px solid var(--line);background:var(--bg)}
+.mnav a:not(.btn){padding:14px 4px;font-size:18px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--line)}
+.mnav .btn{margin-top:14px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:50;width:58px;height:58px;border-radius:50%;background:var(--wa);box-shadow:0 10px 26px #0f5c3266;place-items:center}
+.fab svg{width:30px;height:30px}
+.paused,.paused *{animation-play-state:paused!important}
+@media(min-width:1440px){.wrap{max-width:1280px}.hero h1{font-size:88px}}
+@media(hover:none){.svc-card:hover,.fp:hover,.card:hover,.piece:hover,.btn:hover{transform:none;box-shadow:none}}
+@media(max-width:820px){
+ .burger{display:flex}.hdr-cta{display:none}
+ .nav .mnav.open{display:flex}
+ .fab{display:grid}
+ .nav .wrap{padding-block:10px}
+ .brand img{height:34px}.brand b{font-size:22px}
+}
+@media(max-width:600px){
+ .band{padding-block:44px}
+ .topbar{font-size:13px}.topbar .wrap{justify-content:center}
+ .hero{padding-top:28px}
+ .hero h1{font-size:clamp(32px,9.4vw,44px)}
+ .hero h1 .l2{gap:12px}.badge{width:68px}
+ .hero p{font-size:16px;margin:16px 0 22px}
+ .happy .btn{flex:1 1 100%}
+ .hero-art{max-width:440px;margin:4px auto 0}
+ .trust{gap:14px;margin-top:28px;padding-top:20px}.trust div{font-size:14px;align-items:flex-start}
+ .stat{padding:12px 16px}.stat b{font-size:30px}
+ .rail{padding-top:24px;gap:12px;scroll-padding-inline:2px}
+ .svc-card{flex-basis:74%}
+ .ribbons{height:110px}.rb{font-size:12.5px;padding:9px 0;margin-top:-18px}
+ .dark{margin-inline:0;padding-inline:max(5vw,16px);padding-block:64px;border-radius:28px 28px 28px 28px}
+ .steps{margin:32px 0 48px;gap:18px}
+ .feat-grid{gap:12px;margin-top:24px}
+ .fp{padding:8px 8px 14px}.fp h3{font-size:16px}.fp p{font-size:13px}.fp button{min-height:40px;padding:0 12px;font-size:13px}
+ .cat-head .btn{width:100%}
+ .tools{flex-wrap:nowrap;flex-direction:column;align-items:stretch}
+ #chips{display:flex!important;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}#chips::-webkit-scrollbar{display:none}
+ .chip{flex:none}
+ .search{max-width:none;flex:none;width:100%;height:48px}
+ .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+ .card{padding:14px}.card h3{font-size:16px}.card p{font-size:13.5px}.card .n{font-size:12px}
+ .more{display:flex;justify-content:center;margin-top:20px}
+ .water{font-size:56px}
+ .clients{gap:8px 20px;font-size:15px}
+ .form{padding:18px}
+ .form .row .btn{flex:1 1 100%}
+ .side a{flex-wrap:wrap}
+ .foot .cta .btn{width:100%}
+ .copy-line{padding-bottom:70px}
+}
+@media(max-width:380px){.grid{grid-template-columns:minmax(0,1fr)}.feat-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<style>
+.ck{position:fixed;left:16px;bottom:16px;z-index:60;max-width:420px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:0 20px 50px #1b1a3a33;display:none;gap:12px}
+.ck.show{display:grid}
+.ck p{margin:0;font-size:14px;color:var(--soft)}
+.ck .r{display:flex;gap:8px;flex-wrap:wrap}.ck .btn{min-height:42px;padding:0 18px;font-size:14px}
+.pv{position:fixed;inset:0;z-index:70;background:#1b1a3acc;display:none;place-items:center;padding:16px}
+.pv.show{display:grid}
+.pv>div{background:var(--card);color:var(--ink);max-width:640px;max-height:84vh;overflow:auto;border-radius:20px;padding:28px}
+.pv h2{font-size:28px;margin-bottom:12px}.pv h3{font-size:17px;margin:18px 0 6px}.pv p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:600px){.ck{left:12px;right:84px;bottom:12px;max-width:none;padding:12px 14px;gap:8px}.ck p{font-size:12.5px;line-height:1.4}.ck .btn{min-height:38px;padding:0 14px}}
+</style>
+<div class="ck" id="ck" role="dialog" aria-label="Aviso de cookies"><p>Usamos cookies para entender como o site é usado e melhorar a sua experiência. Você pode aceitar ou recusar os cookies de estatística. <a href="#privacidade" class="pvOpen">Saiba mais</a>.</p><div class="r"><button type="button" class="btn" id="ckY">Aceitar</button><button type="button" class="btn ghost" id="ckN">Recusar</button></div></div>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-labelledby="pvTitle"><div>
+<h2 id="pvTitle">Política de privacidade</h2>
+<p>Esta política explica como a Supra Visual Print trata as informações de quem visita este site, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+<h3>Quais dados coletamos</h3><p>O formulário de orçamento não envia nada para os nossos servidores: ele apenas monta uma mensagem que você decide enviar pelo WhatsApp. Se você aceitar os cookies de estatística, coletamos dados anônimos de navegação, como páginas visitadas e tipo de aparelho.</p>
+<h3>Para que usamos</h3><p>Para responder ao seu pedido de orçamento e para melhorar o site e a nossa comunicação.</p>
+<h3>Com quem compartilhamos</h3><p>Com ferramentas de estatística e de anúncios, como Google e Meta, somente se você aceitar os cookies. Não vendemos seus dados.</p>
+<h3>Seus direitos</h3><p>Você pode pedir acesso, correção ou exclusão dos seus dados e mudar sua escolha de cookies a qualquer momento pelo link "Cookies" no rodapé. Fale com a gente pelo WhatsApp (11) 93492-1327.</p>
+<div style="margin-top:22px"><button type="button" class="btn" id="pvX">Fechar</button></div>
+</div></div>
+<a class="fab" href="https://wa.me/5511934921327" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 5-1.3A9.8 9.8 0 1 0 12 2.2zm0 17.8c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 1 1 12 20zm4.5-6c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z" fill="#fff"/></svg></a>
+<script>
+{
+const CAT={pap:['Cartões e papelaria','#2a9fd8'],ade:['Adesivos e etiquetas','#9a3f91'],sin:['Banners e sinalização','#ecc52c'],bri:['Brindes e personalizados','#5b3fd0'],pro:['Promocional e eventos','#e8504c']};
+const P=[
+['Adesivos M²','ade','Branco e transparente, com acabamento brilho ou fosco.'],
+['Adesivos rótulo e etiquetas','ade','Rótulos e etiquetas para produtos e embalagens.'],
+['Almofadas personalizadas','bri','Tactel, 40 x 40 cm, com a sua foto ou arte.'],
+['Backdrop','sin','Lona 440 g com ilhós, ideal para eventos e fotos.'],
+['Banners e faixas','sin','Para fachadas, eventos e pontos de venda.'],
+['Blocos, comandas e receituários','pap','Blocos numerados para o dia a dia do seu negócio.'],
+['Bottons','bri','Para campanhas, eventos e brindes.'],
+['Calendários e folhinhas','pro','De mesa e de parede, com a sua marca o ano todo.'],
+['Camisas, coletes e abadás','bri','Uniformes e peças para eventos.'],
+['Carimbos e almofadas','pap','Carimbos personalizados e almofadas de reposição.'],
+['Cartaz','pro','Divulgação de ofertas, eventos e avisos.'],
+['Cartão de visita e cartão fidelidade','pap','Laminação, verniz localizado, cantos arredondados e cortes especiais.'],
+['Catálogos','pro','Para apresentar produtos e serviços.'],
+['Cavalete','sin','Sinalização de calçada para chamar o cliente.'],
+['Cobre placa','sin','Proteção e identificação personalizada.'],
+['Cordões','bri','Cordões personalizados para crachás.'],
+['Crachás','bri','Identificação para equipes e eventos.'],
+['Credenciais','pro','Acesso e identificação em eventos.'],
+['Displays','sin','Displays de balcão, como o de pagamento com Pix.'],
+['Envelopes','pap','Envelopes com a identidade da sua empresa.'],
+['Folders e mala direta','pro','Para apresentar sua empresa e campanhas.'],
+['Forro de bandeja','pro','Para lanchonetes, hamburguerias e restaurantes.'],
+['Ímã de geladeira','bri','Sua marca e telefone sempre à vista do cliente.'],
+['Lixeira para carro','bri','Brinde útil e personalizado.'],
+['Manta magnética adesivada','sin','Identificação removível para veículos.'],
+['Marcador de página','pap','Para livrarias, escolas e brindes.'],
+['Molduras e quadros','bri','Quadros decorativos e fotos emolduradas.'],
+['Panfletos, flyers e folhetos','pro','Divulgação em grande quantidade.'],
+['Papel de seda','bri','Personalizado para embalar com a sua marca.'],
+['Papel para presente','bri','Embrulhos com a identidade da loja.'],
+['Papel timbrado','pap','Documentos e orçamentos com a sua marca.'],
+['Pastas','pap','Pastas personalizadas para propostas e documentos.'],
+['Placas PVC personalizadas','sin','Sinalização interna e externa.'],
+['Porta documentos','bri','Para concessionárias, oficinas e serviços.'],
+['Postais','pap','Cartões-postais personalizados.'],
+['Solapas','pro','Embalagens e fechamentos personalizados.'],
+['Tags','pap','Diversos formatos e acabamentos.'],
+['Tapetes e capachos','bri','Com a sua arte na entrada da loja ou no carro.'],
+['Wind banner','sin','PVC vinílico em diversas cores.'],
+['X banner ou indoor','sin','Lona front light ou tecido oxford.']];
+
+const ART={
+cards:`<g transform="translate(50 120) rotate(-12)"><rect width="150" height="88" rx="6" fill="#1b1a3a"/><path d="M75 26l10 16-10 16-10-16z" fill="#c9a548"/></g><g transform="translate(70 150) rotate(8)"><rect width="150" height="88" rx="6" fill="#fff"/><rect y="78" width="150" height="10" fill="#2a9fd8"/><circle cx="40" cy="40" r="20" fill="#9a3f91"/><path d="M76 32h56M76 48h40" stroke="#c9c6df" stroke-width="6" stroke-linecap="round"/></g>`,
+stick:`<circle cx="100" cy="130" r="46" fill="#fff"/><circle cx="100" cy="130" r="34" fill="#9a3f91"/><circle cx="170" cy="180" r="34" fill="#fff"/><circle cx="170" cy="180" r="24" fill="#ecc52c"/><rect x="60" y="200" width="80" height="54" rx="8" fill="#fff"/><rect x="70" y="210" width="60" height="16" rx="4" fill="#2a9fd8"/>`,
+wind:`<path d="M80 290h50l-6-12h-38z" fill="#1b1a3a"/><path d="M95 60V290" stroke="#fff" stroke-width="4"/><path d="M95 66Q170 74 164 140Q152 220 140 268H95Z" fill="#9a3f91"/><path d="M110 110V240" stroke="#ecc52c" stroke-width="9" stroke-dasharray="20 10" stroke-linecap="round"/><path d="M150 290h44l-6-12h-32z" fill="#1b1a3a"/><path d="M162 90V290" stroke="#fff" stroke-width="4"/><path d="M162 96Q222 104 216 160Q206 230 198 268H162Z" fill="#2a9fd8"/>`,
+shirt:`<path d="M70 90l40-22q20 16 40 0l40 22 22 44-30 14-12-20V270H90V128l-12 20-30-14z" fill="#3e7fc7"/><path d="M110 68q20 16 40 0" fill="none" stroke="#2c5f9a" stroke-width="6"/><circle cx="130" cy="150" r="24" fill="#fff" opacity=".9"/><path d="M118 150h24" stroke="#9a3f91" stroke-width="6" stroke-linecap="round"/>`,
+fold:`<g transform="translate(40 80) rotate(-6)"><path d="M0 8L60 0V180L0 188Z" fill="#ecc52c"/><path d="M60 0L120 8V188L60 180Z" fill="#fff"/><path d="M120 8L180 0V180L120 188Z" fill="#9a3f91"/><path d="M72 40h36M72 56h30M72 72h36" stroke="#c9c6df" stroke-width="6" stroke-linecap="round"/><circle cx="30" cy="60" r="16" fill="#fff"/><rect x="134" y="120" width="34" height="34" rx="4" fill="#fff"/></g>`,
+pill:`<rect x="55" y="95" width="150" height="150" rx="28" fill="#fff"/><rect x="72" y="112" width="116" height="116" rx="20" fill="#f6c9cf"/><path d="M100 170q30-40 60 0" fill="none" stroke="#9a3f91" stroke-width="8" stroke-linecap="round"/><circle cx="112" cy="150" r="7" fill="#2c2a5e"/><circle cx="148" cy="150" r="7" fill="#2c2a5e"/>`,
+cal:`<path d="M60 250L100 110H220L180 250Z" fill="#c8c6e6"/><path d="M74 246L110 116H210L174 246Z" fill="#fff"/><path d="M110 116H210L202 140H103Z" fill="#2a9fd8"/>`,
+xban:`<path d="M95 290L130 200M165 290L130 200" stroke="#fff" stroke-width="4"/><rect x="80" y="50" width="100" height="220" rx="4" fill="#fff"/><path d="M98 76L162 150M162 76L98 150" stroke="#9a3f91" stroke-width="14" stroke-linecap="round"/><rect x="96" y="176" width="68" height="10" rx="5" fill="#2c2a5e"/><rect x="96" y="210" width="68" height="20" rx="10" fill="#ecc52c"/>`
+};
+const SVC=[['Cartões de visita','cards'],['Adesivos e rótulos','stick'],['Wind banner','wind'],['Camisas e uniformes','shirt'],['Panfletos e folders','fold'],['Almofadas','pill'],['Calendários','cal'],['X banner e indoor','xban']];
+const rail=document.getElementById('rail');
+rail.innerHTML=SVC.map(([l,k],i)=>`<div class="svc-card"><svg viewBox="0 0 260 325" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${ART[k]}</svg><span class="num">${String(i+1).padStart(2,'0')}</span><span class="lbl">${l}</span></div>`).join('');
+const step=d=>{const c=rail.querySelector('.svc-card');rail.scrollBy({left:d*(c.offsetWidth+18),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+
+const names=P.map(p=>p[0]);const rib=arr=>arr.concat(arr).map(n=>`<span>${n}</span><span>✦</span>`).join('');
+document.getElementById('rba').innerHTML=rib(names.slice(0,20));document.getElementById('rbb').innerHTML=rib(names.slice(20));
+
+const FEAT=[['Cartão de visita e cartão fidelidade','Cartões de visita','cards','Laminação, verniz e cortes especiais'],['Wind banner','Wind banner','wind','PVC vinílico em diversas cores'],['Adesivos rótulo e etiquetas','Adesivos e rótulos','stick','Para produtos e embalagens'],['Camisas, coletes e abadás','Camisas e uniformes','shirt','Para equipes e eventos']];
+document.getElementById('featg').innerHTML=FEAT.map(([v,t,k,d],i)=>`<article class="fp rv" style="--d:${(i%4)*.1}s"><span class="ph"><svg viewBox="0 30 260 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${ART[k]}</svg></span><h3>${t}</h3><p>${d}</p><button type="button" data-p="${v}">Pedir orçamento</button></article>`).join('');
+
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+let cur='all';
+const chips=document.getElementById('chips'),grid=document.getElementById('grid'),q=document.getElementById('q');
+chips.innerHTML=[['all','Todos']].concat(Object.entries(CAT).map(([k,v])=>[k,v[0]])).map(([k,l])=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${k==='all'}">${l}</button>`).join('');
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+let showAll=false;const mq=window.matchMedia('(max-width:600px)');
+function render(){
+  const t=norm(q.value.trim());
+  let list=P.map((p,i)=>[i+1,...p]).filter(([,n,k,d])=>(cur==='all'||k===cur)&&(!t||norm(n+' '+d).includes(t)));
+  const lim=mq.matches&&!showAll&&cur==='all'&&!t;const mb=document.getElementById('more');if(mb)mb.parentNode.style.display=lim?'':'none';if(lim)list=list.slice(0,8);
+  grid.innerHTML=list.length?list.map(([i,n,k,d])=>`<article class="card"><span class="n"><i style="background:${CAT[k][1]}"></i>${String(i).padStart(2,'0')} · ${CAT[k][0]}</span><h3>${esc(n)}</h3><p>${esc(d)}</p><button type="button" data-p="${esc(n)}">Orçar este</button></article>`).join(''):`<div class="empty">Nenhum produto com esse nome. Fale com a gente no WhatsApp que a gente vê se faz.</div>`;
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.k;chips.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===b));render()});
+q.addEventListener('input',render);
+document.getElementById('more').addEventListener('click',()=>{showAll=true;render()});
+mq.addEventListener?.('change',render);
+
+const fp=document.getElementById('fp');
+fp.innerHTML='<option value="">Escolha um produto</option>'+P.map(p=>`<option>${esc(p[0])}</option>`).join('')+'<option>Outro produto</option>';
+fp.value='Cartão de visita e cartão fidelidade';
+const pv=document.getElementById('pv'),send=document.getElementById('send');
+function msg(){
+  const v=id=>document.getElementById(id).value.trim();
+  const l=['Olá, Supra Visual Print! Gostaria de um orçamento.'];
+  if(v('fn'))l.push('Nome: '+v('fn'));
+  l.push('Produto: '+(v('fp')||'a definir'));
+  if(v('fq'))l.push('Quantidade: '+v('fq'));
+  if(v('fs'))l.push('Tamanho: '+v('fs'));
+  l.push('Arte: vou enviar pronta');
+  if(v('fd'))l.push('Prazo: '+v('fd'));
+  if(v('fm'))l.push('Detalhes: '+v('fm'));
+  return l.join('\n');
+}
+function upd(){const m=msg();pv.textContent=m;send.href='https://wa.me/5511934921327?text='+encodeURIComponent(m)}
+['fp','fq','fs','fn','fd','fm'].forEach(id=>document.getElementById(id).addEventListener('input',upd));
+document.body.addEventListener('click',e=>{const b=e.target.closest('button[data-p]');if(!b)return;fp.value=b.dataset.p;upd();document.getElementById('orcamento').scrollIntoView();setTimeout(()=>document.getElementById('fq').focus({preventScroll:true}),450)});
+document.getElementById('cp').addEventListener('click',async()=>{const n=document.getElementById('cpn');try{await navigator.clipboard.writeText(msg());n.textContent='Mensagem copiada.'}catch(_){n.textContent='Não deu para copiar aqui; selecione o texto acima.'}});
+document.getElementById('f').addEventListener('submit',e=>e.preventDefault());
+render();upd();
+
+/* promo */
+try{if(localStorage.getItem('promoX')==='1')document.getElementById('promo').hidden=true}catch(_){}
+document.getElementById('promoX').addEventListener('click',()=>{document.getElementById('promo').hidden=true;try{localStorage.setItem('promoX','1')}catch(_){}});
+/* kits */
+document.querySelectorAll('[data-kit]').forEach(b=>b.addEventListener('click',()=>{fp.value='Outro produto';document.getElementById('fm').value='Kit '+b.dataset.kit;upd();document.getElementById('orcamento').scrollIntoView()}));
+/* simulador */
+const TH=[['Marinho Supra','#2c2a5e','#ffffff','#ecc52c','linear-gradient(90deg,#2a9fd8,#9a3f91,#ecc52c)'],['Preto e dourado','#151515','#f3e6c4','#c9a548','#c9a548'],['Branco clean','#ffffff','#1d1b45','#9a3f91','linear-gradient(90deg,#2a9fd8,#9a3f91)'],['Amarelo vibrante','#f2d93a','#2c2a5e','#2c2a5e','#2c2a5e'],['Rosa confeitaria','#f6c9cf','#5a1f45','#9a3f91','#9a3f91'],['Verde natural','#1f6b4f','#f2f7ef','#b9ece0','#b9ece0']];
+let th=0;const sw=document.getElementById('sw'),cx=document.getElementById('cardx'),fl=document.getElementById('flip');
+sw.innerHTML=TH.map((t,i)=>`<button type="button" aria-label="${t[0]}" title="${t[0]}" aria-pressed="${i===0}" style="background:linear-gradient(135deg,${t[1]} 55%,${t[3]} 55%)"></button>`).join('');
+const g=id=>document.getElementById(id);
+function sim(){
+  const t=TH[th];cx.style.setProperty('--cb',t[1]);cx.style.setProperty('--ct',t[2]);cx.style.setProperty('--ca',t[3]);cx.style.setProperty('--cs',t[4]);
+  const n=g('sN').value.trim()||'Seu nome';g('pvN').textContent=n;g('pvL').textContent=n.charAt(0).toUpperCase();
+  g('pvC').textContent=g('sC').value.trim();g('pvT').textContent=g('sT').value.trim()||'(11) 00000-0000';g('pvI').textContent=g('sI').value.trim()||'@seuinstagram';g('pvE').textContent=g('sE').value.trim()||'Seu endereço';
+  g('pvE').parentNode.style.display=g('sE').value.trim()?'':'none';
+  const fmt=document.querySelector('input[name=fmt]:checked').value,lam=document.querySelector('input[name=lam]:checked').value,v=g('sV').checked,r=g('sR').checked,q=g('sQ').value;
+  fl.classList.toggle('sq',fmt.startsWith('Quadrado'));cx.style.setProperty('--r',r?'22px':'5px');
+  cx.classList.toggle('glossy',lam.endsWith('brilho'));cx.classList.toggle('matte',lam.endsWith('fosca'));cx.classList.toggle('spot',v);
+  const ac=[lam];if(v)ac.push('verniz localizado');if(r)ac.push('cantos arredondados');
+  g('pvMeta').textContent=fmt+' · '+ac.join(', ')+' · '+q;
+  const m=['Olá, Supra Visual Print! Montei um cartão de visita no site e quero um orçamento.','Nome/empresa: '+n,'Cargo/ramo: '+(g('sC').value.trim()||'-'),'Telefone no cartão: '+(g('sT').value.trim()||'-'),'Instagram: '+(g('sI').value.trim()||'-'),'Cores: '+t[0],'Formato: '+fmt,'Acabamento: '+ac.join(', '),'Quantidade: '+q,'Arte: vou enviar pronta'].join('\n');
+  g('simSend').href='https://wa.me/5511934921327?text='+encodeURIComponent(m);
+}
+sw.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;th=[...sw.children].indexOf(b);[...sw.children].forEach(x=>x.setAttribute('aria-pressed',x===b));sim()});
+g('simF').addEventListener('input',sim);g('simF').addEventListener('change',sim);
+g('turn').addEventListener('click',()=>{const bk=cx.classList.toggle('back');g('turn').textContent=bk?'Ver a frente':'Ver o verso'});
+sim();
+/* privacidade e cookies (LGPD) */
+const GA_ID='';const PIXEL_ID='';
+function loadTracking(){if(GA_ID){const s1=document.createElement('script');s1.async=true;s1.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s1);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA_ID)}
+ if(PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL_ID);fbq('track','PageView')}}
+const ck=g('ck');let cks=null;try{cks=localStorage.getItem('ck')}catch(_){}
+if(cks==='y')loadTracking();else if(!cks)setTimeout(()=>ck.classList.add('show'),2500);
+const setCk=v=>{try{localStorage.setItem('ck',v)}catch(_){}ck.classList.remove('show');if(v==='y')loadTracking()};
+g('ckY').addEventListener('click',()=>setCk('y'));g('ckN').addEventListener('click',()=>setCk('n'));g('ckOpen').addEventListener('click',()=>ck.classList.add('show'));
+const pvd=g('pv');const openPv=e=>{e.preventDefault();pvd.classList.add('show');g('pvX').focus()};
+document.querySelectorAll('#privLink,.pvOpen').forEach(a=>a.addEventListener('click',openPv));
+g('pvX').addEventListener('click',()=>pvd.classList.remove('show'));pvd.addEventListener('click',e=>{if(e.target===pvd)pvd.classList.remove('show')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')pvd.classList.remove('show')});
+
+const bg=document.getElementById('burger'),mn=document.getElementById('mnav');
+bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Fechar menu':'Abrir menu')});
+mn.addEventListener('click',e=>{if(e.target.closest('a')){mn.classList.remove('open');bg.setAttribute('aria-expanded','false')}});
+const pio=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('paused',!e.isIntersecting))):null;
+if(pio)document.querySelectorAll('.hero,.ribbons,.dark').forEach(el=>pio.observe(el));
+
+const lb=document.getElementById('ldbar');let pr=0;const tk=setInterval(()=>{pr=Math.min(pr+8+Math.random()*14,90);lb.style.width=pr+'%'},140);
+const t0=Date.now();
+const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'}):null;
+const watch=()=>document.querySelectorAll('.rv:not(.on)').forEach(el=>io?io.observe(el):el.classList.add('on'));
+let fdone=false;const finish=()=>{if(fdone)return;fdone=true;clearInterval(tk);lb.style.width='100%';setTimeout(()=>{document.getElementById('loader').classList.add('done');document.body.classList.add('go');watch();
+  const st=document.querySelector('.stat b');if(st){let c=0;const it=setInterval(()=>{c+=2;st.textContent=Math.min(c,40);if(c>=40)clearInterval(it)},30)}},Math.max(0,(innerWidth<600?800:1300)-(Date.now()-t0)))};
+if(document.readyState==='complete')finish();else{window.addEventListener('load',finish,{once:true});setTimeout(finish,3500)}
+}
+</script>
+</body>
+</html>

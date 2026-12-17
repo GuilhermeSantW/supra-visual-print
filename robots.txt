@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://supra-visual-print.pages.dev/sitemap.xml
